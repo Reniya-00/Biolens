@@ -1,0 +1,13 @@
+langchain>=0.3
+langgraph>=0.2
+langchain-community>=0.3
+langchain-chroma>=0.1
+langchain-ollama>=0.2
+langchain-text-splitters>=0.3
+pypdf>=4.0
+docx2txt>=0.8
+streamlit>=1.38
+pydicom>=2.4
+nibabel>=5.2
+pillow>=10.0
+numpy>=1.26
